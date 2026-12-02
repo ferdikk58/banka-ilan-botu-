@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Gizli bilgiler — ASLA depoya yüklemeyin
+.env
+
+# Bot geçici dosyaları
+*.bozuk
+*.tmp
+_gecici.json

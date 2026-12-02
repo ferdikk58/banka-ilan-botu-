@@ -1,0 +1,4 @@
+# Yalnızca config.py'de "js": True olan bir kaynak varsa gerekir.
+# GitHub Actions bunu otomatik algılayıp kurar; yerelde:
+#   pip install -r requirements-js.txt && python -m playwright install chromium
+playwright>=1.47,<2
