@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Google Alert - Kuveyt Türk iş ilanı</title>
+  <entry>
+    <id>tag:google.com,2013:googlealerts/feed:111</id>
+    <title type="html">Kuveyt Türk &lt;b&gt;Operasyon&lt;/b&gt; Yetkilisi - Kadıköy Şube</title>
+    <link href="https://www.google.com/url?rct=j&amp;url=https://ornek.com/ilan/123" rel="alternate"/>
+    <published>2026-12-01T10:00:00Z</published>
+    <content type="html">İstanbul Kadıköy şubemizde görev alacak operasyon yetkilisi arıyoruz.</content>
+  </entry>
+</feed>

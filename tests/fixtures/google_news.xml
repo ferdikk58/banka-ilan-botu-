@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<channel>
+  <title>"müfettiş yardımcısı" banka - Google Haberler</title>
+  <link>https://news.google.com/search?q=m%C3%BCfetti%C5%9F</link>
+  <item>
+    <title>Halkbank 700 personel alımı yapacak: Müfettiş yardımcısı başvuru şartları - Milliyet</title>
+    <link>https://news.google.com/rss/articles/CBMiAAA?oc=5</link>
+    <guid isPermaLink="false">CBMiAAA</guid>
+    <pubDate>{GUN1}</pubDate>
+    <description>&lt;a href="https://news.google.com/rss/articles/CBMiAAA"&gt;Halkbank 700 personel alımı&lt;/a&gt;</description>
+    <source url="https://www.milliyet.com.tr">Milliyet</source>
+  </item>
+  <item>
+    <title>Halkbank personel alımı ne zaman? Başvuru ekranı - Hürriyet</title>
+    <link>https://news.google.com/rss/articles/CBMiBBB?oc=5</link>
+    <guid isPermaLink="false">CBMiBBB</guid>
+    <pubDate>{GUN1}</pubDate>
+    <source url="https://www.hurriyet.com.tr">Hürriyet</source>
+  </item>
+  <item>
+    <title>Ziraat Katılım 20 müfettiş yardımcısı alacak - NTV</title>
+    <link>https://news.google.com/rss/articles/CBMiCCC?oc=5</link>
+    <guid isPermaLink="false">CBMiCCC</guid>
+    <pubDate>{GUN2}</pubDate>
+    <source url="https://www.ntv.com.tr">NTV</source>
+  </item>
+  <item>
+    <title>Ziraat Bankası işe alım sınav sonuçları açıklandı - Sabah</title>
+    <link>https://news.google.com/rss/articles/CBMiDDD?oc=5</link>
+    <guid isPermaLink="false">CBMiDDD</guid>
+    <pubDate>{GUN2}</pubDate>
+    <source url="https://www.sabah.com.tr">Sabah</source>
+  </item>
+  <item>
+    <title>Akbank kredi kampanyası başladı - Ekonomim</title>
+    <link>https://news.google.com/rss/articles/CBMiEEE?oc=5</link>
+    <guid isPermaLink="false">CBMiEEE</guid>
+    <pubDate>{GUN2}</pubDate>
+    <source url="https://www.ekonomim.com">Ekonomim</source>
+  </item>
+  <item>
+    <title>Bir belediye 50 zabıta alımı yapacak - Haber</title>
+    <link>https://news.google.com/rss/articles/CBMiFFF?oc=5</link>
+    <guid isPermaLink="false">CBMiFFF</guid>
+    <pubDate>{GUN2}</pubDate>
+  </item>
+  <item>
+    <title>Eski haber: VakıfBank müfettiş yardımcısı alımı - Eski</title>
+    <link>https://news.google.com/rss/articles/CBMiGGG?oc=5</link>
+    <guid isPermaLink="false">CBMiGGG</guid>
+    <pubDate>{ESKI}</pubDate>
+  </item>
+</channel>
+</rss>
