@@ -1,0 +1,71 @@
+name: Banka İlan Takip
+
+on:
+  schedule:
+    - cron: "23 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      kuru_calistirma:
+        description: "Kuru çalıştırma: Telegram'a gönderme, kayıt dosyalarını değiştirme"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: banka-ilan-takip
+  cancel-in-progress: false
+
+jobs:
+  takip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v6
+
+      - name: Python kur
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Bağımlılıkları yükle
+        run: pip install -r requirements.txt
+
+      - name: JavaScript gerekiyor mu?
+        id: js
+        run: echo "gerekli=$(python main.py --js-gerekli-mi)" >> "$GITHUB_OUTPUT"
+
+      - name: Playwright kur
+        if: steps.js.outputs.gerekli == 'true'
+        run: |
+          pip install -r requirements-js.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Botu çalıştır
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DRY_RUN: ${{ github.event.inputs.kuru_calistirma == 'true' && '1' || '0' }}
+        run: python main.py
+
+      - name: Kayıt dosyalarını depoya işle
+        if: always() && github.event.inputs.kuru_calistirma != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add seen_jobs.json excluded_jobs.json
+          if git diff --cached --quiet; then
+            echo "Kayıtlarda değişiklik yok."
+            exit 0
+          fi
+          git commit -m "chore: ilan kayıtları güncellendi [skip ci]"
+          for deneme in 1 2 3; do
+            if git pull --rebase --autostash && git push; then
+              exit 0
+            fi
+            sleep $((deneme * 10))
+          done
+          exit 1
