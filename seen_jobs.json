@@ -335,241 +335,241 @@
  },
  "kaynak_durumu": {
   "kariyernet-ara:adil-katilim": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?kw=Adil+Kat%C4%B1l%C4%B1m",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet-ara:ziraat-dinamik": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?kw=Ziraat+Dinamik",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:10526": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=10526&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:10978": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=10978&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:11495": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=11495&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:12015": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=12015&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:12166": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=12166&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:1299": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=1299&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:1359": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=1359&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:142300": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=142300&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:16410": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=16410&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:16728": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=16728&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:17235": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=17235&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:18116": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=18116&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:19138": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=19138&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:22380": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=22380&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:225993": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=225993&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:225997": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=225997&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:226055": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=226055&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:226199": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=226199&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:231412": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=231412&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:2667": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=2667&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:28158": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=28158&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:28820": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=28820&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:29477": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=29477&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:29983": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=29983&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:31971": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=31971&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:320538": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=320538&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:34153": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=34153&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:3491": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=3491&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:361409": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=361409&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:40309": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=40309&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:421514": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=421514&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:439506": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=439506&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:46624": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=46624&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:5108": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=5108&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:514709": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=514709&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:8065": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=8065&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:8735": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=8735&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
   },
   "kariyernet:93218": {
-   "ardisik_hata": 7,
+   "ardisik_hata": 8,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=93218&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-06",
    "uyari_gonderildi": true
