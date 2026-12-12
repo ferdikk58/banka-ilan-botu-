@@ -145,6 +145,17 @@
    "pozisyon": "Akbank 3 Farklı Pozisyon İçin Yeni Personel Alımı İlanları Yayımladı",
    "son": "2026-12-07"
   },
+  "rss-4fe4c126b8a4": {
+   "banka": "Türkiye Finans",
+   "durum": "tekrar",
+   "ilk": "2026-12-12",
+   "iz": "c19acfd30a5a",
+   "kaynak": "Google Haberler · Banka Personel Alımı",
+   "konum": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGxVckdNbkZ1dWU0cC03SThXYWtjdmVGVFRpX25adDVYRFBpN1RrVUNNOXFLRmJJUDcyZHNGRkVYZnB2QzBiVlc3cmhhX2VQaHR3OU9rY3d5SkFGSl9QSVZ3TFktNkxaRXE2aW5DcmgyM2pQbzhXOW9aNi1yak9pb1ZCUlBsR3NuZ2pyZk5vY0t5REVVUWFsNVFycEhrazhzcVZxYkR6OWV4OUR5cHJNUV9DNE5zQ3ZJYUE?oc=5",
+   "pozisyon": "Türkiye Finans Katilim Bankasi 40 Farkli Pozisyonda Personel Alimi Yapacak",
+   "son": "2026-12-12"
+  },
   "rss-63f982324421": {
    "banka": "Türkiye Finans",
    "durum": "tekrar",
@@ -177,6 +188,17 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeUM5NEJzbURlcDNidjVlZ1RmRHN6clVNbDFDTUZLX1llbkNidHZMWkxOUWk0eTh0WlVvOF9yVzFWTVo3Sm9NN2swUHJVMnZzQ0ZJMk1lOFNDNU9fWTh6WlVFX3BiT3BOZkwtZktHNXVrYThjbVF5bEZTS0tsWFNuTlRGU0tWTGNPbVRPZXloNDNtc0JYMVdYQ29NMA?oc=5",
    "pozisyon": "QNB 1 Farklı Pozisyon İçin Personel Alımı Duyuruldu",
    "son": "2026-12-08"
+  },
+  "rss-706d259b98f0": {
+   "banka": "Yapı Kredi",
+   "durum": "tekrar",
+   "ilk": "2026-12-12",
+   "iz": "b261b5ca337d",
+   "kaynak": "Google Haberler · Banka Personel Alımı",
+   "konum": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTzRTMmdicHhDcVZZcWtXdVRndUVDTTV0eVdpeE43aEdIS29sN3o3RUJzSTVFWkJxY2JRRlJUSFpBQldlMlpnR1U1a1R6b01SdmMwLWRaQkU0NG9ud0FPYWtDanZkT0lhR3NWeU4tV2NHeVV6aWdBT01YbTdOX05FS3BOMnJBZ1FzSGhzR3E2eksyQWZGS1RhTnNyWnhvU3hBVGZyR3dXQ3FjN1pqVGRUcWo5QTJEaVpNX1I2SnRiMTVOdExTV0dN?oc=5",
+   "pozisyon": "Yapı Kredi Bankası 4 Farklı Mühendislik Kadrosunda Personel Alımı Yapacağını Duyurdu",
+   "son": "2026-12-12"
   },
   "rss-732870f6c416": {
    "banka": "ING",
@@ -299,6 +321,17 @@
    "pozisyon": "Aktif Bank Farklı Pozisyonlar İçin Personel Alımı Yapacağını Duyurdu",
    "son": "2026-12-12"
   },
+  "rss-aaab10152b6f": {
+   "banka": "Şekerbank",
+   "durum": "tekrar",
+   "ilk": "2026-12-12",
+   "iz": "2ed517d1141f",
+   "kaynak": "Google Haberler · Banka Personel Alımı",
+   "konum": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMGc5eW4wUWZGWXc2VS1CcGFGalN1RUNXQ0dJVklfM3V1aEE3WFp4UGVJOWpDQUxoWWZTRldXSm1xMDNMb1pmSmxTeF8zakpqZ3M5ZjIydUt5eDdDdEJPRWE3MWQxV0M2b2d0eERvbGdrU0xrTE42TWJVNFBlcXpuRFo0Sm1nbkVQd1gtNWZsVUJPbDZBNE5qZmYtTFhMQVB1ZkJ2Zi1PcGVmN3lFbEhoN3NRTQ?oc=5",
+   "pozisyon": "Şekerbank 21 Farklı Şehirde 24 Yeni Personel Alımı Yapacağını Duyurdu",
+   "son": "2026-12-12"
+  },
   "rss-ad4c63cc50b9": {
    "banka": "Türkiye Finans",
    "durum": "tekrar",
@@ -308,7 +341,7 @@
    "konum": "",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPS2hWMlRuNHJiRHRvc0xfMXZGQlFoUmVNOTlSMGl2T1JBcklsS0laeTZvSTRRdFoyeHlmZHBsQk1WS09vdmxRQ1Nfc29CdFNsNlVGUjZiNXJnRmYzaWYyQ2dJN0JzdDF2U1ViOUgwZHR5M09KUGpJLWItZFEyOHBsckNFaFNYV1o2X1BUM1IwTU13Mm5NSlIyQmNYREUybVI1NERPelNHUmtxMWFjTnd6cE9LOFM3UXlDanlTc3RNMA?oc=5",
    "pozisyon": "Türkiye Finans Katılım Bankası Farklı Pozisyonlar İçin Personel Alımı Duyurusu",
-   "son": "2026-12-11"
+   "son": "2026-12-12"
   },
   "rss-ad6bf1760ccd": {
    "banka": "ING",
@@ -332,6 +365,17 @@
    "pozisyon": "Türk Ekonomi Bankası (TEB) 5 Farklı Pozisyona Personel Alımı Yapacağını Duyurdu",
    "son": "2026-12-08"
   },
+  "rss-b43b13a2f494": {
+   "banka": "QNB",
+   "durum": "tekrar",
+   "ilk": "2026-12-12",
+   "iz": "4af9b379eab6",
+   "kaynak": "Google Haberler · Banka Personel Alımı",
+   "konum": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWTZDMlZtcVpUWVhCNEZ3b0M3TWs3Tl80a1FqN09ma2EzY2JkTVh6TmZ6NE9jbTBHQUxUMENaam12S1JpaUtPS1JsRXFXeGpYVUYycWFTVko2WDZBYUVKVGRRS0ZCc3NJdGE2ek9aMlZNQ3VjM0M1eU9oTTZNYVNLTEhRQXJrLXdVV2lVMFFWLW9pNDJuNi1GQ2RId0pEY3owU0toUUpZMHlTUVcyZnlIWkZ4cHBhaVhZTnVod2RNVE4?oc=5",
+   "pozisyon": "QNB Türkiye Genelinde 20 Farklı Pozisyon İçin Personel Alımı Yapacağını Duyurdu",
+   "son": "2026-12-12"
+  },
   "rss-c0ec52ca5439": {
    "banka": "Emlak Katılım",
    "durum": "tekrar",
@@ -342,6 +386,17 @@
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEtJZ1ZBMFdQeklFbndGTVdsakhqU0dISFFjanZtYWoyazlwWHBDUlE0UVlZT255c1N6SUtCTGxTWUt4ZjFlMjR2OG45WDY0eXFVLU9iaWhCMnh2ckVLV3JvM0tNX3hFaTU2SVIxMHNCR1B2bHhXSFZIc1BRS2lyWjJubUF1X3hlWS13a21PczhUd2ZFY2pwMERvM1pYTkRHSzZnQlZsMmdvOXBFWTRWdm1YaHBSakx6NHk1SDFUU282ZDJmTU1Z?oc=5",
    "pozisyon": "Emlak Katılım Kart Ürünleri Ürün Geliştirme Uzmanı Personel Alımı Yapacağını Duyurdu",
    "son": "2026-12-06"
+  },
+  "rss-c1197dca3b79": {
+   "banka": "Yapı Kredi",
+   "durum": "tekrar",
+   "ilk": "2026-12-12",
+   "iz": "b261b5ca337d",
+   "kaynak": "Google Haberler · Banka Personel Alımı",
+   "konum": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOEk0R1FoMk5kQmJKb1VPb0VYdGl3OWtrZUFvdXJHRWJwRTlzc3lRdFFHck1rbHlLSEp0MVJ4ckFPa2lBS0JianA5Q0ZkQnA0QVFMNEdYSHFsSm16OFh6NTNTb2lIcm1jdDY1WjQwcUhmdDdEMHR2V3RXU0RoWUR2WjF2Q2lyTldTLV90bWNDd3FvbDhGWHZRbjBmYkpIenB1cFVHWnEtR0F1a0lxamRWaDNVVQ?oc=5",
+   "pozisyon": "Yapı Kredi 8 Farklı Şehirde 13 Yeni Personel Alımı Yapacağını Duyurdu",
+   "son": "2026-12-12"
   },
   "rss-c180da918d89": {
    "banka": "Yapı Kredi",
@@ -500,251 +555,251 @@
  },
  "kaynak_durumu": {
   "izleme:02c937c0d081": {
-   "ardisik_hata": 1,
+   "ardisik_hata": 2,
    "son_hata": "Bağlantı hatası: ConnectTimeout: https://kariyer.halkbank.com.tr/tr/sende-aramiza-katil/tecrubeliyim.html",
    "son_hata_tarihi": "2026-12-12"
   },
   "izleme:8ae66aa70b69": {
-   "ardisik_hata": 1,
+   "ardisik_hata": 2,
    "son_hata": "Bağlantı hatası: ConnectTimeout: https://kariyer.halkbank.com.tr/tr/sende-aramiza-katil/yeni-mezunum.html",
    "son_hata_tarihi": "2026-12-12"
   },
   "kariyernet-ara:adil-katilim": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?kw=Adil+Kat%C4%B1l%C4%B1m",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet-ara:ziraat-dinamik": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?kw=Ziraat+Dinamik",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:10526": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=10526&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:10978": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=10978&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:11495": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=11495&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:12015": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=12015&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:12166": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=12166&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:1299": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=1299&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:1359": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=1359&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:142300": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=142300&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:16410": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=16410&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:16728": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=16728&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:17235": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=17235&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:18116": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=18116&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:19138": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=19138&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:22380": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=22380&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:225993": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=225993&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:225997": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=225997&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:226055": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=226055&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:226199": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=226199&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:231412": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=231412&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:2667": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=2667&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:28158": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=28158&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:28820": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=28820&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:29477": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=29477&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:29983": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=29983&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:31971": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=31971&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:320538": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=320538&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:34153": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=34153&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:3491": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=3491&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:361409": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=361409&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:40309": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=40309&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:421514": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=421514&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:439506": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=439506&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:46624": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=46624&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:5108": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=5108&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:514709": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=514709&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:8065": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=8065&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:8735": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=8735&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
   },
   "kariyernet:93218": {
-   "ardisik_hata": 19,
+   "ardisik_hata": 20,
    "son_hata": "HTTP 403: https://www.kariyer.net/is-ilanlari?fpi=93218&hc=T&scj=true",
    "son_hata_tarihi": "2026-12-12",
    "uyari_gonderildi": true
