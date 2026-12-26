@@ -1,6 +1,18 @@
 {
  "aciklama": "Siber güvenlik / bilgi güvenliği nedeniyle bu bottan dışlanan ilanlar.",
  "ilanlar": {
+  "kariyernet-4618738": {
+   "banka": "ING",
+   "ilk": "2026-12-26",
+   "kaynak": "Kariyer.net",
+   "konum": "İstanbul",
+   "link": "https://www.kariyer.net/is-ilani/ing-turkiye-blockchain-security-engineer-4618738",
+   "pozisyon": "Blockchain Security Engineer ING Türkiye İstanbul (Tümü) Hibrit",
+   "son": "2026-12-26",
+   "terimler": [
+    "security engineer"
+   ]
+  },
   "rss-4dbb439927a8": {
    "banka": "Aktif Bank",
    "ilk": "2026-12-04",
