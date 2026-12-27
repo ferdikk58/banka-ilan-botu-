@@ -1858,19 +1858,19 @@
  },
  "kaynak_durumu": {
   "izleme:02c937c0d081": {
-   "ardisik_hata": 46,
+   "ardisik_hata": 47,
    "son_hata": "Bağlantı hatası: ConnectTimeout: https://kariyer.halkbank.com.tr/tr/sende-aramiza-katil/tecrubeliyim.html",
    "son_hata_tarihi": "2026-12-27",
    "uyari_gonderildi": true
   },
   "izleme:739f640cd4e0": {
-   "ardisik_hata": 37,
+   "ardisik_hata": 38,
    "son_hata": "HTTP 404: https://www.ziraatbank.com.tr/tr/bankamiz/insan-kaynaklari/acik-pozisyonlar",
    "son_hata_tarihi": "2026-12-27",
    "uyari_gonderildi": true
   },
   "izleme:8ae66aa70b69": {
-   "ardisik_hata": 46,
+   "ardisik_hata": 47,
    "son_hata": "Bağlantı hatası: ConnectTimeout: https://kariyer.halkbank.com.tr/tr/sende-aramiza-katil/yeni-mezunum.html",
    "son_hata_tarihi": "2026-12-27",
    "uyari_gonderildi": true
