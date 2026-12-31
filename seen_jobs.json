@@ -1159,6 +1159,17 @@
    "pozisyon": "DenizBank 2 Farklı Pozisyonda Personel Alımı Yapacağını Duyurdu",
    "son": "2026-12-23"
   },
+  "rss-3868badfa2b2": {
+   "banka": "QNB",
+   "durum": "tekrar",
+   "ilk": "2026-12-31",
+   "iz": "4af9b379eab6",
+   "kaynak": "Google Haberler · Uzman Yardımcılığı",
+   "konum": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSUhmS3RLMk5NeTJZVXpNV3FUMmlRbHdyTmYyVThFZFdOU3h6eXhvZDNmbEo0MkNweXp4LUFSaGRMTmlmcEl6R0l3aEQ3UVJvZ0Z6LWlRX3dQbU1Ibkp4N1M4c3hZNkdhYlZQdEZpS05yOGFmMGdvQUxJSzdzMnBzZnBPUy1ZVGp3VUdZM2c3aXNCQzUtRHVEZ0cxMVp4eTZKc0ZqdA?oc=5",
+   "pozisyon": "QNB 24 Farklı Pozisyonda Personel Alımı Yapacağını Duyurdu",
+   "son": "2026-12-31"
+  },
   "rss-39dad13bb049": {
    "banka": "Garanti BBVA",
    "durum": "ozet",
@@ -2012,19 +2023,19 @@
  },
  "kaynak_durumu": {
   "izleme:02c937c0d081": {
-   "ardisik_hata": 59,
+   "ardisik_hata": 60,
    "son_hata": "Bağlantı hatası: ConnectTimeout: https://kariyer.halkbank.com.tr/tr/sende-aramiza-katil/tecrubeliyim.html",
    "son_hata_tarihi": "2026-12-31",
    "uyari_gonderildi": true
   },
   "izleme:739f640cd4e0": {
-   "ardisik_hata": 50,
+   "ardisik_hata": 51,
    "son_hata": "HTTP 404: https://www.ziraatbank.com.tr/tr/bankamiz/insan-kaynaklari/acik-pozisyonlar",
    "son_hata_tarihi": "2026-12-31",
    "uyari_gonderildi": true
   },
   "izleme:8ae66aa70b69": {
-   "ardisik_hata": 59,
+   "ardisik_hata": 60,
    "son_hata": "Bağlantı hatası: ConnectTimeout: https://kariyer.halkbank.com.tr/tr/sende-aramiza-katil/yeni-mezunum.html",
    "son_hata_tarihi": "2026-12-31",
    "uyari_gonderildi": true
